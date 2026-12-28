@@ -1,0 +1,9 @@
+# Profile patch layer shipped by dsh-plugin-auto-expand-think. Installing this
+# package as a profile dependency (it declares dsh.bundle) appends this layer,
+# mounting the trivial host plugin. The row name is the package name so the
+# client module host pairs it with this package's dsh.client browser bundle
+# (lib/client.js), where the observer and the settings row live. The host half
+# is a no-op: auto-expansion is a pure browser-side behavior.
+- insert:
+    - id: plugin-auto-expand-think
+      name: dsh-plugin-auto-expand-think

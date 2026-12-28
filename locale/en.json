@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Auto-expand thinking",
+    "description": "Adds a switch to Settings > General > Display that automatically opens Think (reasoning) blocks when they appear in the chat. Blocks you collapse yourself stay collapsed. The preference persists across sessions.",
+    "detail": "docs/DETAIL.md"
+  }
+}
